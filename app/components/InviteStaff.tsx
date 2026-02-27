@@ -27,7 +27,7 @@ export default function InviteStaff() {
   return (
     <div>
       <input
-        placeholder="staff@email.com"
+        placeholder="staff@gmail.com"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />
